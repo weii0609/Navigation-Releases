@@ -3,7 +3,7 @@
   "subtitle": "Official SideStore / AltStore Release Source",
   "identifier": "com.twrider.navigation.source",
   "sourceURL": "https://raw.githubusercontent.com/weii0609/Navigation-Releases/main/source.json",
-  "iconURL": "https://raw.githubusercontent.com/weii0609/Navigation-Releases/main/assets/AppIcon.png?v=2.1",
+  "iconURL": "https://raw.githubusercontent.com/weii0609/Navigation-Releases/main/assets/AppIcon.png?v=2.2",
   "tintColor": "#007AFF",
   "apps": [
     {
@@ -12,10 +12,19 @@
       "developerName": "weii0609",
       "subtitle": "Taiwan Scooter Navigation",
       "localizedDescription": "專為台灣機車騎士設計的 3D 導航 App，支援待轉區提示、路段管制標籤、測速防誤報提醒與多路線規劃。",
-      "iconURL": "https://raw.githubusercontent.com/weii0609/Navigation-Releases/main/assets/AppIcon.png?v=2.1",
+      "iconURL": "https://raw.githubusercontent.com/weii0609/Navigation-Releases/main/assets/AppIcon.png?v=2.2",
       "tintColor": "#007AFF",
       "category": "navigation",
       "versions": [
+        {
+          "version": "2.2",
+          "buildVersion": "11",
+          "date": "2026-12-08T10:20:22Z",
+          "localizedDescription": "v2.2：三層速限校準、60fps 平滑縮放、台灣地址雙引擎搜尋與 DeepSeek AI 路線助手",
+          "downloadURL": "https://github.com/weii0609/Navigation-Releases/releases/download/v2.2/Navigation-2.2.ipa",
+          "size": 1878599,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "2.1",
           "buildVersion": "10",
