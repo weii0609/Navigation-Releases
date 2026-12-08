@@ -1,0 +1,8 @@
+{
+  "version": "2026.12.08",
+  "updated_at": "2026-12-08T15:37:37+08:00",
+  "cameras_url": "https://raw.githubusercontent.com/weii0609/Navigation-Releases/main/data/tw_cameras.json",
+  "rules_url": "https://raw.githubusercontent.com/weii0609/Navigation-Releases/main/data/tw_scooter_rules.json",
+  "cameras_count": 1890,
+  "rules_count": 70569
+}
