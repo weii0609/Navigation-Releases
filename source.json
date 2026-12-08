@@ -18,6 +18,15 @@
       "versions": [
         {
           "version": "2.0.3",
+          "buildVersion": "8",
+          "date": "2026-12-08T10:05:30Z",
+          "localizedDescription": "效能優化與台灣導航更新",
+          "downloadURL": "https://github.com/weii0609/Navigation-Releases/releases/download/v2.0.3/Navigation-2.0.3.ipa",
+          "size": 1878605,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.0.3",
           "buildVersion": "7",
           "date": "2026-12-08T08:58:18Z",
           "localizedDescription": "效能優化",
