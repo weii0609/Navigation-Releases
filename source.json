@@ -17,6 +17,15 @@
       "category": "navigation",
       "versions": [
         {
+          "version": "1.0.3",
+          "buildVersion": "3",
+          "date": "2026-12-08T07:51:42Z",
+          "localizedDescription": "修復appidname",
+          "downloadURL": "https://github.com/weii0609/Navigation-Releases/releases/download/v1.0.3/Navigation-1.0.3.ipa",
+          "size": 2530240,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.2",
           "buildVersion": "2",
           "date": "2026-12-08T07:38:42Z",
