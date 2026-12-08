@@ -17,6 +17,15 @@
       "category": "navigation",
       "versions": [
         {
+          "version": "2.0",
+          "buildVersion": "4",
+          "date": "2026-12-08T08:27:56Z",
+          "localizedDescription": "修改摘要  搜尋結果圖釘清除機制  在 RootNavigationView.swift 地圖頂部新增懸浮毛玻璃「清除搜尋結果 ×」按鈕，並在 IdleSearchSheetView.swift 搜尋框與結果區提供清除入口。 在 NavigationViewModel.swift 新增 clearSearchResults()，於點擊清除、關閉地點卡、將待機抽屜收合回底端，或開始／結束導航時自動清空所有臨時搜尋圖釘。  正式版隱藏模擬導航控制列  已在 ActiveNavigationSheetView.swift 將 simulationControlBar（1x / 2x 模擬與停止按鈕）及 TopNavigationHUDView.swift 的待轉格測試點擊包進 #if DEBUG ... #endif，Release .ipa 完全不顯示。  導航中地圖「＋ / －」縮放按鈕  在 FloatingToolbarView.swift 工具列下方新增僅於 isNavigating 顯示的毛玻璃 ＋ / － 按鈕，點擊時平滑調整 MapCamera 距離（約 ±35%）並共用 5 秒自動跟隨暫停邏輯（NavigationViewModel.swift）。  語音播報語言獨立設定  在 AppLocalization.swift 與 SettingsAndImportView.swift 的「測速與地圖顯示」新增 @AppStorage 儲存的 語音播報語言（預設固定 繁體中文（台灣），含 English、日本語、한국어），與 iPhone 系統語言完全隔離。 VoiceGuidanceService.swift（含測速類型播報詞彙 NavigationModels.swift）與 ValhallaRoutingService.swift 全面改讀此設定並優先挑選該語系本機 .premium > .enhanced Siri 語音。  點選搜尋地點自動置中上半部可視地圖  NavigationViewModel.swift 的 selectPlaceForPreview(_:) 改為立即以 withAnimation(.easeInOut) 縮放至 distance: 650，並將相機中心緯度向南偏移補償底部資訊卡高度，讓藍色目標大頭針精準落於上半部可視畫面中央。  啟動立即定位使用者真實位置  移除寫死的板橋車站初始座標，NavigationViewModel.swift 啟動時優先讀取 CoreLocation 現有座標或使用原生 .userLocation(fallback: .automatic)，並於 LocationNavigationManager.swift 授權取得首筆 GPS 座標瞬間自動飛往目前位置。  移除非導航待轉按鈕＋搜尋列右側新增「路線」入口  FloatingToolbarView.swift 嚴格以 if viewModel.isNavigating 控制待轉（遵20）按鈕顯示。 IdleSearchSheetView.swift 頂部搜尋列改為 HStack(spacing: 10)，右側緊鄰系統藍 #007AFF「路線」按鈕（arrow.triangle.turn.up.right.diamond.fill），點擊直接進入支援起點／終點編輯與對調的 RoutePlanningSheetView.swift。  區分待機位置標與導航位置標  ScooterMapView.swift 於待機與路線規劃模式顯示原生風格 AppleMapsBlueDotView（白框系統藍圓點＋即時指南針半透明藍色朝向光束），進入導航後切換回白底圓形＋藍色導航箭頭游標（ScooterHeadingCursorView）。  搜尋結果顯示語言獨立切換（繁體中文 / English）  在 SettingsAndImportView.swift 新增 搜尋結果語言（預設 繁體中文），MapKitPlaceSearchService.swift 透過 CLGeocoder 帶入指定 Locale（zh-Hant-TW / en-US）進行地標與反向地理編碼，並修正英文地址逗號空格排版。  亮暗色模式＋依日出日落自動切換  在 ColorHex.swift 實作零外部依賴的天文日出日落計算器 SolarAppearanceCalculator 與 AppAppearanceMode（自動（依日出日落）、淺色模式、深色模式），並於設定頁底部顯示今日日出／日落時間。 全面將所有 HUD、工具列、底層抽屜與設定頁改為自適應亮／暗色語意配色，並由 NavigationAppMain.swift 與 RootNavigationView.swift 統一驅動（每分鐘與回到前景自動刷新）。  更新 App Icon 並清理暫存檔  已透過 sips 將根目錄的 icon_source.jpeg 轉檔為 1024x1024、無 Alpha 透明通道（hasAlpha: no）的 AppIcon.png，並刪除原始暫存圖檔。",
+          "downloadURL": "https://github.com/weii0609/Navigation-Releases/releases/download/v2.0/Navigation-2.0.ipa",
+          "size": 2530236,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.0.3",
           "buildVersion": "3",
           "date": "2026-12-08T07:51:42Z",
