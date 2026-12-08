@@ -18,6 +18,15 @@
       "versions": [
         {
           "version": "2.1",
+          "buildVersion": "10",
+          "date": "2026-12-08T10:11:20Z",
+          "localizedDescription": "效能優化",
+          "downloadURL": "https://github.com/weii0609/Navigation-Releases/releases/download/v2.1/Navigation-2.1.ipa",
+          "size": 1878596,
+          "minOSVersion": "17.0"
+        },
+        {
+          "version": "2.1",
           "buildVersion": "9",
           "date": "2026-12-08T10:07:55Z",
           "localizedDescription": "效能優化",
