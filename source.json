@@ -3,7 +3,7 @@
   "subtitle": "Official SideStore / AltStore Release Source",
   "identifier": "com.twrider.navigation.source",
   "sourceURL": "https://raw.githubusercontent.com/weii0609/Navigation-Releases/main/source.json",
-  "iconURL": "https://raw.githubusercontent.com/weii0609/Navigation-Releases/main/assets/AppIcon.png?v=3.2",
+  "iconURL": "https://raw.githubusercontent.com/weii0609/Navigation-Releases/main/assets/AppIcon.png?v=3.3",
   "tintColor": "#007AFF",
   "apps": [
     {
@@ -12,10 +12,19 @@
       "developerName": "weii0609",
       "subtitle": "Taiwan Scooter Navigation",
       "localizedDescription": "專為台灣機車騎士設計的 3D 導航 App，支援待轉區提示、路段管制標籤、測速防誤報提醒與多路線規劃。",
-      "iconURL": "https://raw.githubusercontent.com/weii0609/Navigation-Releases/main/assets/AppIcon.png?v=3.2",
+      "iconURL": "https://raw.githubusercontent.com/weii0609/Navigation-Releases/main/assets/AppIcon.png?v=3.3",
       "tintColor": "#007AFF",
       "category": "navigation",
       "versions": [
+        {
+          "version": "3.3",
+          "buildVersion": "16",
+          "date": "2026-12-22T10:05:50Z",
+          "localizedDescription": "全新日夜介面與圖示，改善 GPS 漂移、跟隨與偏航重算，更新執法資料。請在設定填入個人 TomTom 或 Stadia 金鑰以使用機車算路，TDX 路況需另設憑證。",
+          "downloadURL": "https://github.com/weii0609/Navigation-Releases/releases/download/v3.3/Navigation-3.3.ipa",
+          "size": 2477124,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "3.2",
           "buildVersion": "15",
