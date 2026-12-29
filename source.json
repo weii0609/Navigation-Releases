@@ -3,7 +3,7 @@
   "subtitle": "Official SideStore / AltStore Release Source",
   "identifier": "com.twrider.navigation.source",
   "sourceURL": "https://raw.githubusercontent.com/weii0609/Navigation-Releases/main/source.json",
-  "iconURL": "https://raw.githubusercontent.com/weii0609/Navigation-Releases/main/assets/AppIcon.png?v=4.0",
+  "iconURL": "https://raw.githubusercontent.com/weii0609/Navigation-Releases/main/assets/AppIcon.png?v=4.0.1",
   "tintColor": "#007AFF",
   "apps": [
     {
@@ -12,10 +12,19 @@
       "developerName": "weii0609",
       "subtitle": "Taiwan Navigation",
       "localizedDescription": "支援汽車、普通重型機車與步行的台灣導航，提供路線選擇與語音提示。",
-      "iconURL": "https://raw.githubusercontent.com/weii0609/Navigation-Releases/main/assets/AppIcon.png?v=4.0",
+      "iconURL": "https://raw.githubusercontent.com/weii0609/Navigation-Releases/main/assets/AppIcon.png?v=4.0.1",
       "tintColor": "#007AFF",
       "category": "navigation",
       "versions": [
+        {
+          "version": "4.0.1",
+          "buildVersion": "19",
+          "date": "2026-12-29T15:29:05Z",
+          "localizedDescription": "沿途支援汽車、機車與步行，選好目的地即規劃，可點選替代路線。底圖需連網，請遵守現場標誌與通行限制。",
+          "downloadURL": "https://github.com/weii0609/Navigation-Releases/releases/download/v4.0.1/Navigation-4.0.1.ipa",
+          "size": 267603029,
+          "minOSVersion": "17.0"
+        },
         {
           "version": "4.0",
           "buildVersion": "18",
